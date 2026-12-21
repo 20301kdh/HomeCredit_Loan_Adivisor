@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 가상환경 및 파이썬 캐시
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# 대용량 원본 CSV 데이터 제외 (학습된 .joblib 모델은 포함)
+*.csv
+*.zip
+backend/data/
+
+# Android Studio 빌드 파일
+android/.gradle/
+android/build/
+android/app/build/
+android/.idea/
+android/local.properties
+*.gz
